@@ -1,0 +1,181 @@
+
+/* Global styling */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+
+  background: linear-gradient(
+    135deg,
+    #090216,
+    #4a033b,
+    #d63067
+  );
+
+  color: #f8fafc;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Main application container */
+#root {
+  min-height: 100vh;
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 24px;
+}
+
+/* Main content */
+.app-container {
+  width: 100%;
+  max-width: 450px;
+  text-align: center;
+}
+
+/* Page heading */
+.page-title {
+  color: #facc15;
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}
+
+/* Product card */
+.card {
+  width: 100%;
+  padding: 30px;
+
+  background: linear-gradient(
+    145deg,
+    #6b233a,
+    #551832
+  );
+
+  border: 1px solid #7653a6;
+  border-radius: 18px;
+
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+
+  transition: transform 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+/* Card hover effect */
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.5);
+}
+
+/* Product title */
+.card h2 {
+  margin: 0 0 20px;
+
+  color: #ffffff;
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+/* Product price */
+.price {
+  margin: 0 0 12px;
+
+  color: #facc15;
+  font-size: 1.8rem;
+  font-weight: 800;
+}
+
+/* Discount information */
+.discount {
+  display: inline-block;
+
+  margin: 0 0 15px;
+  padding: 7px 15px;
+
+  background-color: #facc15;
+  color: #1e103b;
+
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+
+/* Tags container */
+.tags {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+
+  gap: 12px;
+  margin-top: 20px;
+}
+
+/* Individual tags */
+.tag {
+  display: inline-block;
+
+  padding: 9px 18px;
+
+  background-color: #51347c;
+  color: #ffffff;
+
+  border: 1px solid #7653a6;
+  border-radius: 30px;
+
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: capitalize;
+
+  transition: all 0.25s ease;
+}
+
+/* Tag hover effect */
+.tag:hover {
+  background-color: #facc15;
+  color: #1e103b;
+  border-color: #facc15;
+  transform: scale(1.05);
+}
+
+/* Highlight first tag */
+.first-tag {
+  background-color: #facc15;
+  color: #1e103b;
+
+  border-color: #facc15;
+  font-weight: 800;
+}
+
+/* Loading and error messages */
+.status {
+  color: #facc15;
+  font-size: 1.2rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Responsive design */
+@media (max-width: 480px) {
+  #root {
+    padding: 16px;
+  }
+
+  .page-title {
+    font-size: 1.6rem;
+  }
+
+  .card {
+    padding: 22px;
+  }
+
+  .card h2 {
+    font-size: 1.25rem;
+  }
+}
